@@ -31,7 +31,7 @@ jobs:
           owner: ${{ github.repository_owner }}
 
       - name: Run yeet
-        uses: docker://ghcr.io/monkescience/yeet:v0.18.4@sha256:6868abf3b6d8020d364f35bbd807561b24669a577f628b907a11e6c8571ebf70
+        uses: docker://ghcr.io/monkescience/yeet:v0.18.6@sha256:a4e1f4b7a784d4d876c33de22c34774e8957aa22c8e9228c8a8a03991de2c673
         with:
           args: release
         env:
